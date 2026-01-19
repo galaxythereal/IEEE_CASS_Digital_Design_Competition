@@ -1,0 +1,75 @@
+Saved training curves to 'training_curves.png'
+
+Saved full-precision model to 'lenet5_mnist.keras'
+
+============================================================
+QUANTIZING WEIGHTS TO 7-BIT FIXED-POINT (Q2.4)
+============================================================
+
+conv1:
+  Original range: [-0.9342, 0.7104]
+  Quantized range: [-15, 11] (fixed-point)
+  Mean absolute error: 0.017060
+
+conv2:
+  Original range: [-0.5763, 0.4086]
+  Quantized range: [-9, 7] (fixed-point)
+  Mean absolute error: 0.015649
+
+fc1:
+  Original range: [-0.5482, 0.4299]
+  Quantized range: [-9, 7] (fixed-point)
+  Mean absolute error: 0.015661
+
+fc2:
+  Original range: [-0.5139, 0.5324]
+  Quantized range: [-8, 9] (fixed-point)
+  Mean absolute error: 0.015561
+
+fc3:
+  Original range: [-0.6878, 0.3991]
+  Quantized range: [-11, 6] (fixed-point)
+  Mean absolute error: 0.015546
+
+============================================================
+EVALUATING QUANTIZED MODEL
+============================================================
+Quantized Test Loss: 0.0409
+Quantized Test Accuracy: 0.9889 (98.89%)
+
+Accuracy drop after quantization: 0.28%
+✓ Quantization acceptable (drop < 1%)
+
+============================================================
+EXPORTING WEIGHTS TO VERILOG .MEM FILES
+Output directory: ./weights_export
+============================================================
+Exported conv1 kernel: ./weights_export/weights_conv1.mem (150 values)
+Exported conv1 bias: ./weights_export/bias_conv1.mem (6 values)
+Exported conv2 kernel: ./weights_export/weights_conv2.mem (2400 values)
+Exported conv2 bias: ./weights_export/bias_conv2.mem (16 values)
+Exported fc1 kernel: ./weights_export/weights_fc1.mem (30720 values)
+Exported fc1 bias: ./weights_export/bias_fc1.mem (120 values)
+Exported fc2 kernel: ./weights_export/weights_fc2.mem (10080 values)
+Exported fc2 bias: ./weights_export/bias_fc2.mem (84 values)
+Exported fc3 kernel: ./weights_export/weights_fc3.mem (840 values)
+Exported fc3 bias: ./weights_export/bias_fc3.mem (10 values)
+
+============================================================
+EXPORTING TEST IMAGES FOR FPGA VERIFICATION
+============================================================
+Exported 100 test images to: ./weights_export/test_images.mem
+Exported 100 test labels to: ./weights_export/test_labels.mem
+Generated weight summary: ./weights_export/weight_summary.txt
+
+======================================================================
+  TRAINING COMPLETE - SUMMARY  
+======================================================================
+Full-precision accuracy: 99.17%
+Quantized accuracy:      98.89%
+Accuracy drop:           0.28%
+Target accuracy:         98.00%
+
+Exported files in: ./weights_export/
+======================================================================
+

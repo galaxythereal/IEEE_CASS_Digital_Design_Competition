@@ -1,0 +1,19 @@
+# IEEE CASS 2025 - LeNet-5 CNN FPGA Implementation
+# Python Requirements
+
+# Core dependencies
+numpy>=1.21.0
+tensorflow>=2.10.0
+
+# UART communication
+pyserial>=3.5
+
+# Image processing (for custom images)
+pillow>=9.0.0
+
+# Data visualization
+matplotlib>=3.5.0
+
+# Optional: Jupyter notebook support
+jupyter>=1.0.0
+ipykernel>=6.0.0

@@ -1,0 +1,44 @@
+============================================================
+LeNet-5 Quantized Weight Summary for FPGA
+============================================================
+
+Layer: conv1
+  Kernel shape: (5, 5, 1, 6)
+  Kernel values: 150
+  Bias shape: (6,)
+  Bias values: 6
+  Layer total: 156
+
+Layer: conv2
+  Kernel shape: (5, 5, 6, 16)
+  Kernel values: 2400
+  Bias shape: (16,)
+  Bias values: 16
+  Layer total: 2416
+
+Layer: fc1
+  Kernel shape: (256, 120)
+  Kernel values: 30720
+  Bias shape: (120,)
+  Bias values: 120
+  Layer total: 30840
+
+Layer: fc2
+  Kernel shape: (120, 84)
+  Kernel values: 10080
+  Bias shape: (84,)
+  Bias values: 84
+  Layer total: 10164
+
+Layer: fc3
+  Kernel shape: (84, 10)
+  Kernel values: 840
+  Bias shape: (10,)
+  Bias values: 10
+  Layer total: 850
+
+============================================================
+TOTAL PARAMETER VALUES: 44426
+Memory required (7-bit): 38873 bytes
+Memory required (8-bit aligned): 44426 bytes
+============================================================
