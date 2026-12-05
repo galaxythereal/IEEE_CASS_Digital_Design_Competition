@@ -1,5 +1,7 @@
 # IEEE CASS 2025 - LeNet-5 CNN FPGA Implementation
 
+[![CI](https://github.com/galaxythereal/IEEE_CASS_Digital_Design_Competition/actions/workflows/ci.yml/badge.svg)](https://github.com/galaxythereal/IEEE_CASS_Digital_Design_Competition/actions/workflows/ci.yml)
+
 Implementation of a Convolutional Neural Network on Arty A7 FPGA for MNIST handwritten digit classification.
 
 ## Project Structure
