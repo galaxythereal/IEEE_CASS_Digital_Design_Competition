@@ -1,0 +1,22 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  rtl:
+    name: RTL (Icarus Verilog)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Icarus Verilog
+        run: sudo apt-get update && sudo apt-get install -y iverilog
+      - name: Elaborate the full LeNet-5 design
+        run: iverilog -g2012 -s lenet5_top -o lenet5_top.vvp rtl/*.v
+      - name: Processing element testbench
+        run: |
+          iverilog -g2012 -o tb_pe.vvp rtl/processing_element.v tb/tb_pe.v
+          vvp tb_pe.vvp | tee tb_pe.log
+          grep -q "ALL TESTS PASSED" tb_pe.log
